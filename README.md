@@ -51,12 +51,6 @@ I share selected projects, technical case studies and additional details about m
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sadiqasg&layout=compact&langs_count=8&theme=default&hide_border=true&bg_color=ffffff&title_color=0f766e&text_color=334155" alt="Most used programming languages in public repositories" />
 </p>
 
-### Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sadiqasg&theme=default&hide_border=true&background=ffffff&ring=0f766e&fire=0f766e&currStreakLabel=0f766e" alt="GitHub contribution streak, longest streak and total contributions" />
-</p>
-
 ### Languages & Tools
 
 **Languages:** JavaScript, TypeScript, Python, SQL
